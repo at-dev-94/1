@@ -1,0 +1,26 @@
+ASX Disclosures Download - QA Notes
+==================================================
+
+Generated: 2026-01-31 19:17:06
+
+
+ILU - Iluka Resources Ltd
+--------------------------------------------------
+Total documents: 4
+  Annual: 1
+  Quarterly: 2
+  Res&Res: 1
+
+  Completeness Check:
+  ✓ ASX announcement list for 2020-2026 has been reviewed
+  ✓ Duplicates removed (same doc attached multiple times)
+  ✓ No missing/unavailable items identified
+  ⚠ NOTE: 1 documents with period 'NA' (flagged in index Notes column)
+
+
+==================================================
+General Notes:
+- All PDFs downloaded in full (not broken links / partial pages)
+- Titles cleaned and consistent
+- Dates in YYYY-MM-DD format
+- Webpage-only items saved as PDF print or HTML with link in index
